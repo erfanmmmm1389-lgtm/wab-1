@@ -1,0 +1,68 @@
+import { Category } from '../types';
+
+export const categories: Category[] = [
+  {
+    id: 't-shirts',
+    persianName: 'تیشرت',
+    englishName: 'T-Shirts & Tops',
+    description: 'تیشرت‌های اورسایز، ساده و بیسیک با پارچه پنبه سنگین و گرم بالا',
+    image: `${import.meta.env.BASE_URL}images/product_oversized_tee_1791044533551.jpg`,
+    itemCount: 4,
+  },
+  {
+    id: 'hoodies',
+    persianName: 'هودی و دورس',
+    englishName: 'Hoodies & Sweatshirts',
+    description: 'هودی‌های گرم سه‌نخ خارخورده با کات مدرن و آستین افتاده',
+    image: `${import.meta.env.BASE_URL}images/campaign_streetwear_look_1791044524926.jpg`,
+    itemCount: 3,
+  },
+  {
+    id: 'shirts',
+    persianName: 'پیراهن',
+    englishName: 'Shirts & Overshirts',
+    description: 'پیراهن‌های کتان، لینن و اورشرت‌های مینیمال با دوخت استاندارد',
+    image: `${import.meta.env.BASE_URL}images/product_minimal_jacket_1791044544172.jpg`,
+    itemCount: 3,
+  },
+  {
+    id: 'pants',
+    persianName: 'شلوار',
+    englishName: 'Trousers & Cargo',
+    description: 'شلوارهای کارگو چندجیب، راسته پارچه‌ای و اسلش‌های شهری',
+    image: `${import.meta.env.BASE_URL}images/campaign_streetwear_look_1791044524926.jpg`,
+    itemCount: 3,
+  },
+  {
+    id: 'jeans',
+    persianName: 'جین',
+    englishName: 'Denim Collection',
+    description: 'شلوارهای جین با بافت ضخیم، دنیم بدون کشسانی و زاپ‌های کنترل‌شده',
+    image: `${import.meta.env.BASE_URL}images/hero_campaign_raven_1791044513173.jpg`,
+    itemCount: 2,
+  },
+  {
+    id: 'jackets',
+    persianName: 'کت و ژاکت',
+    englishName: 'Jackets & Outerwear',
+    description: 'بامبر ژاکت، اورکوت‌های سبک و کاپشن‌های مینیمال ضدباد',
+    image: `${import.meta.env.BASE_URL}images/product_minimal_jacket_1791044544172.jpg`,
+    itemCount: 3,
+  },
+  {
+    id: 'shoes',
+    persianName: 'کفش',
+    englishName: 'Footwear & Sneakers',
+    description: 'اسنیکرهای چرم طبیعی و زیره حجیم طراحی شده برای راحتی روزمره',
+    image: `${import.meta.env.BASE_URL}images/hero_campaign_raven_1791044513173.jpg`,
+    itemCount: 2,
+  },
+  {
+    id: 'accessories',
+    persianName: 'اکسسوری',
+    englishName: 'Accessories',
+    description: 'کلاه کپ بافت متراکم، کیف‌های دوشی کراس‌بادی و کمربندهای چرمی مینیمال',
+    image: `${import.meta.env.BASE_URL}images/editorial_accessories_1791044553973.jpg`,
+    itemCount: 3,
+  },
+];

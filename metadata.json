@@ -1,0 +1,6 @@
+{
+  "name": "RAVEN | ریون - پوشاک معاصر آقایان",
+  "description": "فروشگاه آنلاین برند ریون (RAVEN): پوشاک مینیمال، استریت‌ویر و مد معاصر آقایان با طراحی منحصربه‌فرد و متریال درجه‌یک.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

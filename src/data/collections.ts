@@ -1,0 +1,58 @@
+import { Collection } from '../types';
+
+export const collections: Collection[] = [
+  {
+    id: 'new-arrival',
+    persianName: 'کالکشن جدید پاییز و زمستان',
+    englishName: 'Autumn / Winter New Arrival',
+    season: '۱۴۰۵ / ۲۰۲۶',
+    description: 'ترکیبی از فرم‌های ساده، رنگ‌های خنثی و جزئیات دقیق برای فصل سرد.',
+    image: `${import.meta.env.BASE_URL}images/hero_campaign_raven_1791044513173.jpg`,
+    itemCount: 8,
+  },
+  {
+    id: 'streetwear',
+    persianName: 'استایل خیابانی معاصر',
+    englishName: 'Contemporary Streetwear',
+    season: 'کالکشن دائمی',
+    description: 'کات‌های اورسایز، شلوارهای کارگو و تکه‌های جسورانه برای زندگی پرشتاب شهری.',
+    image: `${import.meta.env.BASE_URL}images/campaign_streetwear_look_1791044524926.jpg`,
+    itemCount: 6,
+  },
+  {
+    id: 'minimal',
+    persianName: 'مجموعه مینیمال و مونوکروم',
+    englishName: 'Minimal & Monochrome',
+    season: 'کالکشن دائمی',
+    description: 'پالت رنگی مشکی، خاکستری، زغالی و شیری. بدون طرح اضافی، تمرکز کامل روی جنس و برش.',
+    image: `${import.meta.env.BASE_URL}images/product_minimal_jacket_1791044544172.jpg`,
+    itemCount: 7,
+  },
+  {
+    id: 'everyday',
+    persianName: 'استایل روزمره کاربردی',
+    englishName: 'Functional Everyday Essentials',
+    season: 'چهارفصل',
+    description: 'تیشرت‌های باکیفیت بالا، شلوارهای راحت و کت‌های سبک برای فعالیت‌های مداوم روزانه.',
+    image: `${import.meta.env.BASE_URL}images/product_oversized_tee_1791044533551.jpg`,
+    itemCount: 5,
+  },
+  {
+    id: 'autumn',
+    persianName: 'کالکشن کپسولی پاییزه',
+    englishName: 'Capsule Autumn Outerwear',
+    season: 'پاییز ۱۴۰۵',
+    description: 'ژاکت‌های پشمی سبک، اورشرت‌های ضخیم و هودی‌های سنگین مناسب روزهای بارانی و خنک.',
+    image: `${import.meta.env.BASE_URL}images/product_minimal_jacket_1791044544172.jpg`,
+    itemCount: 6,
+  },
+  {
+    id: 'summer',
+    persianName: 'کالکشن لینن و خنک تابستان',
+    englishName: 'Breathable Summer Essentials',
+    season: 'تابستان',
+    description: 'پیراهن‌های نخ پنبه خالص و لینن طبیعی با جریان هوای عالی و سبکی بی‌نظیر.',
+    image: `${import.meta.env.BASE_URL}images/product_oversized_tee_1791044533551.jpg`,
+    itemCount: 4,
+  },
+];

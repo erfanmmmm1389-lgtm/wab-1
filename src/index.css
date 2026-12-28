@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-black: #111111;
+    --color-charcoal: #1E1E22;
+    --color-background: #FBFBF9;
+    --color-surface: #F3F3F1;
+    --color-surface-hover: #EAEAE8;
+    --color-text: #111111;
+    --color-muted: #71717A;
+    --color-border: #E4E4E0;
+    --color-border-dark: #27272A;
+    --color-accent: #2B2B2B;
+    --font-sans: 'Vazirmatn', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    direction: rtl;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Editorial type rules */
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F1EF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4C4C0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999995;
+}
+
+/* Tabular numbers for price and metrics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean image backdrop */
+.image-backdrop {
+  background-color: #F1F1EF;
+}
+
